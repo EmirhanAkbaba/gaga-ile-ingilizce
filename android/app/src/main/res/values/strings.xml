@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Gaga</string>
+    <string name="title_activity_main">Gaga ile İngilizce</string>
+    <string name="package_name">com.emirhanakbaba.gagaileingilizce</string>
+    <string name="custom_url_scheme">com.emirhanakbaba.gagaileingilizce</string>
+</resources>
